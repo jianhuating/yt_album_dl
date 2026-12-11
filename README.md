@@ -83,5 +83,10 @@ python3 .agents/skills/yt-album-dl/scripts/verify_album.py \
 │               ├── download_album.py
 │               └── verify_album.py
 ├── .gitignore
+├── LICENSE
 └── README.md
 ```
+
+## License
+
+Released under the [MIT License](LICENSE). Intended for personal, lawful use in compliance with applicable copyright laws and YouTube's Terms of Service.
